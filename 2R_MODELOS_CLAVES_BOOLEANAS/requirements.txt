@@ -1,0 +1,4 @@
+# Descargar recursos necesarios (solo la primera vez)
+#nltk.download('punkt')
+#nltk.download('punkt_tab')
+#nltk.download('stopwords')
